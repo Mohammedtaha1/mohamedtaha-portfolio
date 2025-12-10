@@ -1,0 +1,214 @@
+/* GENERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0d0d0d;
+  color: #eee;
+}
+
+/* NAVBAR */
+.navbar {
+  padding: 20px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #4aa8ff;
+}
+
+.navbar nav a {
+  color: #ddd;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.navbar nav a:hover {
+  color: #4aa8ff;
+}
+
+/* HERO */
+.hero {
+  padding: 80px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.hero-text h2 {
+  font-size: 42px;
+}
+
+.hero-text span {
+  color: #4aa8ff;
+}
+
+.hero-text p {
+  margin-top: 10px;
+  color: #bbb;
+  max-width: 450px;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  background: #4aa8ff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.btn-outline {
+  border: 2px solid #4aa8ff;
+  background: none;
+  margin-left: 10px;
+}
+
+.hero-box img {
+  width: 260px;
+  border-radius: 12px;
+  border: 3px solid #4aa8ff;
+  box-shadow: 0 0 20px #4aa8ff55;
+}
+
+/* PROJECTS */
+.projects {
+  padding: 80px 10%;
+  background: #111;
+}
+
+.section-title {
+  color: #4aa8ff;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+
+.btn-small {
+  background: #4aa8ff;
+  padding: 8px 15px;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* CONTACT */
+.contact {
+  padding: 80px 10%;
+}
+
+.contact-info a {
+  color: #4aa8ff;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 30px;
+  background: #111;
+  margin-top: 40px;
+  color: #777;
+}
+
+/* =====================
+   ANIMATIONS
+===================== */
+
+.animate-fade {
+  animation: fadeIn 1s ease forwards;
+}
+
+.animate-slide {
+  animation: slideIn 1s ease forwards;
+}
+
+.animate-up {
+  animation: moveUp 1.2s ease forwards;
+}
+
+.delay2 { animation-delay: .4s; }
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { transform: translateX(60px); opacity: 0; }
+  to   { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes moveUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+
+/* =====================
+   RESPONSIVE DESIGN
+===================== */
+
+@media (max-width: 900px) {
+  .hero {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .hero-text p {
+    margin: 0 auto;
+  }
+
+  .hero-box {
+    margin-top: 40px;
+  }
+
+  .navbar nav {
+    display: none; /* ممكن أعمل Menu button لو عايز */
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-text h2 {
+    font-size: 32px;
+  }
+
+  .hero-box img {
+    width: 200px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
